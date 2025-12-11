@@ -1,0 +1,13 @@
+Model: KNN
+
+ROC AUC: 0.955751
+Average Precision (AP): 0.344613
+
+              precision    recall  f1-score   support
+
+           0     0.9997    0.9828    0.9912     85295
+           1     0.0784    0.8446    0.1434       148
+
+    accuracy                         0.9825     85443
+   macro avg     0.5390    0.9137    0.5673     85443
+weighted avg     0.9981    0.9825    0.9897     85443

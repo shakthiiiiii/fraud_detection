@@ -1,0 +1,13 @@
+Model: DecisionTree
+
+ROC AUC: 0.889278
+Average Precision (AP): 0.012202
+
+              precision    recall  f1-score   support
+
+           0     0.9998    0.8867    0.9398     85295
+           1     0.0135    0.8919    0.0265       148
+
+    accuracy                         0.8867     85443
+   macro avg     0.5066    0.8893    0.4832     85443
+weighted avg     0.9981    0.8867    0.9383     85443

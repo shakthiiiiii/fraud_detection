@@ -1,0 +1,13 @@
+Model: SVM
+
+ROC AUC: 0.972226
+Average Precision (AP): 0.648195
+
+              precision    recall  f1-score   support
+
+           0     0.9997    0.9874    0.9935     85295
+           1     0.1036    0.8378    0.1844       148
+
+    accuracy                         0.9872     85443
+   macro avg     0.5517    0.9126    0.5890     85443
+weighted avg     0.9982    0.9872    0.9921     85443

@@ -1,0 +1,13 @@
+Model: LogisticRegression
+
+ROC AUC: 0.971128
+Average Precision (AP): 0.651290
+
+              precision    recall  f1-score   support
+
+           0     0.9998    0.9775    0.9885     85295
+           1     0.0640    0.8851    0.1194       148
+
+    accuracy                         0.9774     85443
+   macro avg     0.5319    0.9313    0.5540     85443
+weighted avg     0.9982    0.9774    0.9870     85443
